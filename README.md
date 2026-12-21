@@ -40,7 +40,7 @@ Whether you're catching up with friends or starting a new conversation, NovaChat
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://nova-chat-2026.netlify.app/
 ```
 
 ### 2. Open the Project
