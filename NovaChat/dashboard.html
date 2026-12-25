@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080919" />
+    <title>Dashboard - NovaChat</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <span class="brand">NovaChat</span>
+      <div class="header-actions">
+        <span id="current-user-name">User</span>
+        <button type="button" id="logout-btn" class="button button-danger">
+          Logout
+        </button>
+      </div>
+    </header>
+
+    <main class="dashboard-wrapper">
+      <div id="dashboard-container" class="dashboard-container hidden">
+        <!-- Left Sidebar: Registered Users -->
+        <aside class="sidebar">
+          <div class="users-title">Registered Users</div>
+          <div id="users-list" class="users-list"></div>
+        </aside>
+
+        <!-- Right Side: Chat Window -->
+        <section class="chat-area">
+          <div id="no-chat-selected" class="no-chat-selected">
+            Select a user to start chatting
+          </div>
+
+          <div id="chat-window" class="chat-window hidden">
+            <div id="chat-header" class="chat-header"></div>
+            <div id="chat-box"></div>
+            <form id="chat-form">
+              <input
+                type="text"
+                id="message-input"
+                class="input"
+                placeholder="Type a message..."
+                autocomplete="off"
+                required
+              />
+              <button type="submit" id="send-btn" class="button button-primary">
+                Send
+              </button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="./dashboard.js"></script>
+  </body>
+</html>
